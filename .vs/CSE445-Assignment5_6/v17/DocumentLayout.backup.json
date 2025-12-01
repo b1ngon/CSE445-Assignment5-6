@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\staff.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\staff.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\staff.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\staff.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\app_data\\staff.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\app_data\\staff.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\tryit\\dlllibrarytest.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\tryit\\dlllibrarytest.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\app_data\\member.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\app_data\\member.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\staff.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\staff.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\signup.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\signup.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\member.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\member.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\member.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\member.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\usercontrols\\logincontrol.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\usercontrols\\logincontrol.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|c:\\users\\barry\\desktop\\barry_assignment5\\webapplication\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE13EB0-680C-4319-90F4-1D1AF27DFA29}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1238,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Site.Master",
+              "RelativeDocumentMoniker": "WebApplication\\Site.Master",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Site.Master",
+              "RelativeToolTip": "WebApplication\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-30T21:06:37.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Logout.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Logout.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Logout.aspx.cs",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Logout.aspx.cs",
+              "RelativeToolTip": "WebApplication\\Logout.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:04:29.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Logout.aspx",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Logout.aspx",
+              "RelativeDocumentMoniker": "WebApplication\\Logout.aspx",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Logout.aspx",
+              "RelativeToolTip": "WebApplication\\Logout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-30T21:04:11.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Staff.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Staff.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Staff.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Staff.aspx.designer.cs",
+              "RelativeToolTip": "WebApplication\\Staff.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:46:13.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Staff.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Staff.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Staff.aspx.cs",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Staff.aspx.cs",
+              "RelativeToolTip": "WebApplication\\Staff.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:40:08.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Staff.aspx",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Staff.aspx",
+              "RelativeDocumentMoniker": "WebApplication\\Staff.aspx",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Staff.aspx",
+              "RelativeToolTip": "WebApplication\\Staff.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-30T19:38:54.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Default.aspx",
+              "RelativeDocumentMoniker": "WebApplication\\Default.aspx",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Default.aspx",
+              "RelativeToolTip": "WebApplication\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-30T19:30:44.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Signup.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Signup.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Signup.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Signup.aspx.designer.cs",
+              "RelativeToolTip": "WebApplication\\Signup.aspx.designer.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAwGQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:15:35.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginControl.ascx",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\UserControls\\LoginControl.ascx",
+              "RelativeDocumentMoniker": "WebApplication\\UserControls\\LoginControl.ascx",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\UserControls\\LoginControl.ascx",
+              "RelativeToolTip": "WebApplication\\UserControls\\LoginControl.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-11-30T19:01:25.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Member.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Member.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Member.aspx.cs",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Member.aspx.cs",
+              "RelativeToolTip": "WebApplication\\Member.aspx.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:54:35.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Member.aspx",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Member.aspx",
+              "RelativeDocumentMoniker": "WebApplication\\Member.aspx",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Member.aspx",
+              "RelativeToolTip": "WebApplication\\Member.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-30T18:53:56.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Signup.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Signup.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Signup.aspx.cs",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Signup.aspx.cs",
+              "RelativeToolTip": "WebApplication\\Signup.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:51:41.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Login.aspx.cs",
+              "RelativeToolTip": "WebApplication\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:47:40.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Signup.aspx",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Signup.aspx",
+              "RelativeDocumentMoniker": "WebApplication\\Signup.aspx",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Signup.aspx",
+              "RelativeToolTip": "WebApplication\\Signup.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-30T18:46:31.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Login.aspx",
+              "RelativeDocumentMoniker": "WebApplication\\Login.aspx",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Login.aspx",
+              "RelativeToolTip": "WebApplication\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-30T18:46:14.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DllLibraryTest.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\TryIt\\DllLibraryTest.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication\\TryIt\\DllLibraryTest.aspx.cs",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\TryIt\\DllLibraryTest.aspx.cs",
+              "RelativeToolTip": "WebApplication\\TryIt\\DllLibraryTest.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:32:40.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\Default.aspx.cs",
+              "RelativeToolTip": "WebApplication\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:26:09.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Staff.xml",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\App_Data\\Staff.xml",
+              "RelativeDocumentMoniker": "WebApplication\\App_Data\\Staff.xml",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\App_Data\\Staff.xml",
+              "RelativeToolTip": "WebApplication\\App_Data\\Staff.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-11-30T18:23:24.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Member.xml",
+              "DocumentMoniker": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\App_Data\\Member.xml",
+              "RelativeDocumentMoniker": "WebApplication\\App_Data\\Member.xml",
+              "ToolTip": "C:\\Users\\Barry\\Desktop\\Barry_Assignment5\\WebApplication\\App_Data\\Member.xml",
+              "RelativeToolTip": "WebApplication\\App_Data\\Member.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-11-30T18:23:22.904Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

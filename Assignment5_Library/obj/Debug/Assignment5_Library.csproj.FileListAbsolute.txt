@@ -1,0 +1,6 @@
+C:\Users\Barry\Source\Repos\CSE445-Assignment-5-6\Assignment5_Library\bin\Debug\Assignment5_Library.dll
+C:\Users\Barry\Source\Repos\CSE445-Assignment-5-6\Assignment5_Library\bin\Debug\Assignment5_Library.pdb
+C:\Users\Barry\Source\Repos\CSE445-Assignment-5-6\Assignment5_Library\obj\Debug\Assignment5_Library.csproj.AssemblyReference.cache
+C:\Users\Barry\Source\Repos\CSE445-Assignment-5-6\Assignment5_Library\obj\Debug\Assignment5_Library.csproj.CoreCompileInputs.cache
+C:\Users\Barry\Source\Repos\CSE445-Assignment-5-6\Assignment5_Library\obj\Debug\Assignment5_Library.dll
+C:\Users\Barry\Source\Repos\CSE445-Assignment-5-6\Assignment5_Library\obj\Debug\Assignment5_Library.pdb
