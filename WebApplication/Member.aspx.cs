@@ -1,21 +1,18 @@
-using Assignment5_Library;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web;
-using System.Web.Security;
 using System.Web.UI;
 using System.Web.UI.WebControls;
-using System.Xml.Linq;
 
 namespace WebApplication
 {
     public partial class Member : System.Web.UI.Page
     {
-        private readonly string memberXmlPath = HttpContext.Current.Server.MapPath("~/App_Data/Member.xml");
-
         protected void Page_Load(object sender, EventArgs e)
         {
+            // 1. SECURITY CHECK (Matches your Login.aspx.cs logic)
+            // If the session is null or the role isn't member, kick them out.
             if (Session["role"] == null || Session["role"].ToString() != "member")
             {
                 Response.Redirect("Login.aspx");
@@ -24,9 +21,11 @@ namespace WebApplication
 
             if (!IsPostBack)
             {
+                // 2. WELCOME MESSAGE (Uses Session data set by Login.aspx)
                 string username = Session["username"] as string;
                 lblWelcome.Text = "Welcome, " + username + "! (Member)";
 
+                // 3. LAST LOGIN (Uses Cookie set by Login.aspx)
                 HttpCookie lastLoginCookie = Request.Cookies["LastLoginTime"];
                 if (lastLoginCookie != null)
                 {
@@ -39,135 +38,50 @@ namespace WebApplication
             }
         }
 
-        protected void btnSubmit_Click(object sender, EventArgs e)
-        {
-            string username = txtUsernameText.Text;
-            string password = txtPasswordText.Text;
+        // --- SERVICE METHODS (From Project 5) ---
 
-            if (IsValidUser(username, password))
-            {
-                FormsAuthentication.SetAuthCookie(username, false);
-                Session["MemberUsername"] = username;
-                Session["MemberLoginTime"] = DateTime.Now;
-
-                // TODO: Load and display member-specific content
-                // Redirect to member area or show success message
-                // ShowMemberContent();
-                Response.Write("Login successful!");
-            }
-            else
-            {
-                // Show error message
-                Response.Write("Invalid username or password.");
-            }
-        }
-
-        // Extra Helpers Section
-
-        private bool IsValidUser(string username, string password)
-        {
-            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
-            {
-                lblLoginError.Text = "Username and password cannot be empty.";
-                return false;
-            }
-
-            string storedHashedPassword = GetStoredHashedPassword(username);
-
-            if (storedHashedPassword == null)
-            {
-                lblLoginError.Text = "User does not exist.";
-                return false;
-            }
-
-            bool isValid = HashingService.VerifyHash(password, storedHashedPassword);
-
-            if (!isValid)
-            {
-                lblLoginError.Text = "Incorrect password.";
-                return false;
-            }
-
-            return true;
-        }
-
-        private string GetStoredHashedPassword(string username)
+        protected void ButtonCF_Click(object sender, EventArgs e)
         {
             try
             {
-                // Load the Member.xml file
-                XDocument doc = XDocument.Load(memberXmlPath);
+                // Connect to the WCF Service
+                // NOTE: Ensure you added "Service Reference" named "ServiceReference1"
+                ServiceReference1.Service1Client prxy = new ServiceReference1.Service1Client();
 
-                // Find the member element with matching username
-                var member = doc.Descendants("member")
-                    .FirstOrDefault(m => m.Element("username")?.Value == username);
+                int c = int.Parse(LabelCF.Text);
+                int f = prxy.c2f(c);
 
-                // Return the password element value, or null if member not found
-                return member?.Element("password")?.Value;
+                ResultCF.Text = f.ToString() + " °F";
+            }
+            catch (FormatException)
+            {
+                ResultCF.Text = "Error: Input must be an integer";
             }
             catch (Exception ex)
             {
-                // Log error to label and return null
-                lblLoginError.Text = "Error accessing member data: " + ex.Message;
-                return null;
+                ResultCF.Text = "Error: " + ex.Message;
             }
         }
 
-        private bool UserExists(string username)
+        protected void ButtonFC_Click(object sender, EventArgs e)
         {
             try
             {
-                XDocument doc = XDocument.Load(memberXmlPath);
+                ServiceReference1.Service1Client prxy = new ServiceReference1.Service1Client();
 
-                // find matching username
-                var existingUser = doc.Descendants("member")
-                    .FirstOrDefault(m => (string)m.Element("username") == username);
+                int f = int.Parse(LabelFC.Text);
+                int c = prxy.f2c(f);
 
-                return existingUser != null;
+                ResultFC.Text = c.ToString() + " °C";
             }
-            catch (Exception)
+            catch (FormatException)
             {
-                lblLoginError.Text = "Error accessing member data.";
-                return false;
+                ResultFC.Text = "Error: Input must be an integer";
             }
-        }
-
-        private void SaveMemberToXml(string username, string hashedPassword)
-        {
-            try
+            catch (Exception ex)
             {
-                XDocument doc = XDocument.Load(memberXmlPath);
-                XElement newMember = new XElement("member",
-                    new XElement("username", username),
-                    new XElement("password", hashedPassword),
-                    new XElement("joinDate", DateTime.Now.ToString("yyyy-MM-dd"))
-                );
-                doc.Root.Add(newMember);
-                doc.Save(memberXmlPath);
+                ResultFC.Text = "Error: " + ex.Message;
             }
-            catch (Exception)
-            {
-                lblLoginError.Text = "Error saving member data.";
-            }
-        }
-
-        protected void btnCreateAccount_Click(object sender, EventArgs e)
-        {
-            string username = txtCreateUsernameText.Text;
-            string password = txtCreatePasswordText.Text;
-
-            if (UserExists(username))
-            {
-                lblCreateAccountError.Text = "Username already exists.";
-                return;
-            }
-
-            string hashedPassword = HashingService.ComputeHash(password);
-            SaveMemberToXml(username, hashedPassword);
-            Response.Write("Account created successfully!");
-
-            txtCreateUsernameText.Text = "";
-            txtCreatePasswordText.Text = "";
         }
     }
 }

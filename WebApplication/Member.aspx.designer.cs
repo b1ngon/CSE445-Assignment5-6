@@ -33,111 +33,66 @@ namespace WebApplication
         protected global::System.Web.UI.WebControls.Label lblLastLogin;
 
         /// <summary>
-        /// txtUsernameLabel control.
+        /// PanelServices control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label txtUsernameLabel;
+        protected global::System.Web.UI.WebControls.Panel PanelServices;
 
         /// <summary>
-        /// txtUsernameText control.
+        /// LabelCF control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtUsernameText;
+        protected global::System.Web.UI.WebControls.TextBox LabelCF;
 
         /// <summary>
-        /// txtPasswordLabel control.
+        /// ButtonCF control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label txtPasswordLabel;
+        protected global::System.Web.UI.WebControls.Button ButtonCF;
 
         /// <summary>
-        /// txtPasswordText control.
+        /// ResultCF control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtPasswordText;
+        protected global::System.Web.UI.WebControls.Label ResultCF;
 
         /// <summary>
-        /// btnSubmit control.
+        /// LabelFC control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnSubmit;
+        protected global::System.Web.UI.WebControls.TextBox LabelFC;
 
         /// <summary>
-        /// lblLoginError control.
+        /// ButtonFC control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblLoginError;
+        protected global::System.Web.UI.WebControls.Button ButtonFC;
 
         /// <summary>
-        /// txtCreateUsernameLabel control.
+        /// ResultFC control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label txtCreateUsernameLabel;
-
-        /// <summary>
-        /// txtCreateUsernameText control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtCreateUsernameText;
-
-        /// <summary>
-        /// txtCreatePasswordLabel control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label txtCreatePasswordLabel;
-
-        /// <summary>
-        /// txtCreatePasswordText control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtCreatePasswordText;
-
-        /// <summary>
-        /// btnCreateAccount control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnCreateAccount;
-
-        /// <summary>
-        /// lblCreateAccountError control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblCreateAccountError;
+        protected global::System.Web.UI.WebControls.Label ResultFC;
     }
 }

@@ -4,3 +4,9 @@ C:\Users\Barry\Desktop\Barry_Assignment5\Assignment5_Library\obj\Release\Assignm
 C:\Users\Barry\Desktop\Barry_Assignment5\Assignment5_Library\obj\Release\Assignment5_Library.csproj.CoreCompileInputs.cache
 C:\Users\Barry\Desktop\Barry_Assignment5\Assignment5_Library\obj\Release\Assignment5_Library.dll
 C:\Users\Barry\Desktop\Barry_Assignment5\Assignment5_Library\obj\Release\Assignment5_Library.pdb
+C:\Users\wiley\Source\Repos\CSE445-Assignment5-6\Assignment5_Library\bin\Release\Assignment5_Library.dll
+C:\Users\wiley\Source\Repos\CSE445-Assignment5-6\Assignment5_Library\bin\Release\Assignment5_Library.pdb
+C:\Users\wiley\Source\Repos\CSE445-Assignment5-6\Assignment5_Library\obj\Release\Assignment5_Library.csproj.AssemblyReference.cache
+C:\Users\wiley\Source\Repos\CSE445-Assignment5-6\Assignment5_Library\obj\Release\Assignment5_Library.csproj.CoreCompileInputs.cache
+C:\Users\wiley\Source\Repos\CSE445-Assignment5-6\Assignment5_Library\obj\Release\Assignment5_Library.dll
+C:\Users\wiley\Source\Repos\CSE445-Assignment5-6\Assignment5_Library\obj\Release\Assignment5_Library.pdb

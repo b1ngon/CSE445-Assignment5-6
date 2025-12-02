@@ -25,7 +25,7 @@
                 <tr>
                     <td>Encryption / Decryption / Hashing</td>
                     <td>DLL (Assignment5_Library)</td>
-                    <td>Your Name</td>
+                    <td>Douglas Rocha</td>
                     <td><a href="TryIt/DLLLibraryTest.aspx">DLLLibraryTest.aspx</a></td>
                     <td>Used by Login / Signup</td>
                 </tr>
@@ -33,23 +33,47 @@
                 <tr>
                     <td>Captcha Control</td>
                     <td>User Control</td>
-                    <td>Your Name</td>
+                    <td>Barry Ngon</td>
                     <td><a href="TryIt/CaptchaTryIt.aspx">CaptchaTryIt.aspx</a></td>
                     <td><a href="Signup.aspx">Signup.aspx</a></td>
                 </tr>
-
                 <tr>
-                    <td>Member Login & Signup</td>
+                    <td>
+                        Cookie (Data Management)
+                        <br />
+                        (Tested via login)
+                    </td>
+                    <td>
+                        Cookie
+                    </td>
+                    <td>
+                        Wiley
+                    </td>
+                    <td>
+                        <b>Resources:</b> HttpCookie class.
+                        <br />
+                        <b>Used:</b> Created in WebUserControl1.ascx.cs. Read in Default.aspx.cs Page_Load to show/hide controls.
+                    </td>
+                    <td><a href="Login.aspx">Login.aspx</a></td>
+                </tr>
+                <tr>
+                    <td>Member Logout & Signup</td>
                     <td>Web Forms + XML</td>
-                    <td>Your Name</td>
+                    <td>Barry Ngon</td>
                     <td><a href="TryIt/TestLoginControl.aspx">TestLoginControl.aspx</a></td>
                     <td><a href="Login.aspx">Login.aspx</a>, <a href="Signup.aspx">Signup.aspx</a></td>
                 </tr>
-
+                <tr>
+                    <td>Member Login</td>
+                    <td>Web Forms + XML</td>
+                    <td>Barry Ngon, Wiley Phillips and Douglas Rocha</td>
+                    <td><a href="TryIt/TestLoginControl.aspx">TestLoginControl.aspx</a></td>
+                    <td><a href="Login.aspx">Login.aspx</a>, <a href="Signup.aspx">Signup.aspx</a></td>
+                </tr>
                 <tr>
                     <td>Member Page</td>
                     <td>GUI Page</td>
-                    <td>Your Name</td>
+                    <td>Wiley Phillips</td>
                     <td>—</td>
                     <td><a href="Member.aspx">Member.aspx</a></td>
                 </tr>
@@ -57,7 +81,7 @@
                 <tr>
                     <td>Staff Page (member list from Member.xml)</td>
                     <td>GUI Page + XML</td>
-                    <td>Your Name</td>
+                    <td>Barry Ngon and Douglas Rocha</td>
                     <td>—</td>
                     <td><a href="Staff.aspx">Staff.aspx</a></td>
                 </tr>
@@ -115,7 +139,15 @@
                 Style="display: inline-block; padding: 10px 20px; text-decoration: none; width: 200px; text-align: center; margin-left: 10px; background-color: #28a745;">
                 Barry's Service Directory
             </asp:HyperLink>
+
+            <asp:HyperLink ID="lnkWileyServiceDirectory" runat="server"
+                NavigateUrl="~/WileyServiceDirectory.aspx"
+                CssClass="btn btn-primary"
+                Style="display: inline-block; padding: 10px 20px; text-decoration: none; width: 200px; text-align: center; margin-left: 10px; background-color: #d9534f; color: white;">
+                Wiley's Service Directory
+            </asp:HyperLink>
         </div>
+        
 
 
     </div>
